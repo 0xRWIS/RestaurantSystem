@@ -1,6 +1,6 @@
-<?php require '../config/database.php';?>
+<?php require __DIR__ . '/../../config/database.php';?>
 <div class="bg-blue-500">
-    <?php include "../app/header.php"; ?>
+    <?php include __DIR__ . "/../../includes/header.php"; ?>
 </div>
 
 <?php
@@ -58,8 +58,8 @@ if (isset($_SESSION["id"])) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../public/assets/css/style.css">
-    <link rel="stylesheet" href="../public/assets/css/input.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/input.css">
     <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.css" />
     <script src="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.js"></script>

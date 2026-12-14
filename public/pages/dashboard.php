@@ -1,6 +1,6 @@
 <?php
 session_start();
-require '../config/database.php';
+require __DIR__ . '/../../config/database.php';
 
 // Check if the user is logged in and has the admin role
 if (isset($_SESSION['role']) && $_SESSION['role'] === 'admin') {
@@ -63,7 +63,7 @@ if (isset($_SESSION['role']) && $_SESSION['role'] === 'admin') {
     <header>
         <div  class="flex justify-between items-center p-4">
             <h2 class="text-yellow-500">DashBoard</h2>
-            <h2><a class= " hover:text-indigo-800 " href="../app/App.php">back home</a></h2>
+            <h2><a class= " hover:text-indigo-800 " href="index.php">back home</a></h2>
         </div>
     </header>
 

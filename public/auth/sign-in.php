@@ -1,13 +1,13 @@
 <?php ob_start();?>
-<?php require "../config/database.php";?>
+<?php require __DIR__ . "/../../config/database.php";?>
 <div class="bg-blue-500">
-    <?php include "../app/header.php"; ?>
+    <?php include __DIR__ . "/../../includes/header.php"; ?>
 </div>
 
 <?php
 // Check if the user is already logged in
 if (isset($_SESSION['id'])){
-    header("Location: ../app/App.php");
+    header("Location: ../pages/index.php");
     exit();
 }
 
@@ -35,7 +35,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             $_SESSION['role'] = $user['role'];
 
             // Successful login: redirect the user
-                header("Location: ../app/App.php");
+                header("Location: ../pages/index.php");
                 exit;
         } else {
             echo "Invalid email or password.";
@@ -53,8 +53,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../public/assets/css/style.css">
-    <link rel="stylesheet" href="../public/assets/css/input.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/input.css">
     <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.css" />
     <script src="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.js"></script>
@@ -82,7 +82,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 </button>
                 <p class="mt-4 text-center text-sm text-gray-600">
                     You don’t have an account? Go  
-                    <a href="../logs/sign-up.php" class="text-blue-500 hover:underline">Sign Up!</a>
+                    <a href="sign-up.php" class="text-blue-500 hover:underline">Sign Up!</a>
                 </p>
             </form>
         </div>

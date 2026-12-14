@@ -1,4 +1,4 @@
 <?php
 
-header("Location: ../RestaurantSystem/app/App.php");
+header("Location: public/pages/index.php");
 exit();

@@ -1,10 +1,10 @@
 <?php 
-require "../config/database.php"; 
+require __DIR__ . "/../../config/database.php"; 
 session_start(); 
 
 // Check if the user is already logged in
 if (isset($_SESSION['id'])) {
-    header("Location: ../app/App.php");
+    header("Location: ../pages/index.php");
     exit(); 
 }
 
@@ -51,7 +51,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             $_SESSION['first_name'] = $user['first_name']; // Fetch first name from the database
             $_SESSION['role'] = $user['role'];
 
-            header("Location: ../app/App.php");
+            header("Location: ../pages/index.php");
             exit();
         } else {
             echo "Error: Unable to execute the query.";
@@ -70,8 +70,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../public/assets/css/style.css">
-    <link rel="stylesheet" href="../public/assets/css/input.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/input.css">
     <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.css" />
     <script src="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.js"></script>
@@ -110,7 +110,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             </form>
             <p class="mt-4 text-center text-sm text-gray-600">
                 Already have an account? 
-                <a href="../logs/sign-in.php" class="text-blue-500 hover:underline">Sign In</a>
+                <a href="sign-in.php" class="text-blue-500 hover:underline">Sign In</a>
             </p>
         </div>
     </div>

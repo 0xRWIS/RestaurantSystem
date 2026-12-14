@@ -1,7 +1,7 @@
 <?php 
 ob_start();
 ?>
-<?php require '../config/database.php';?>
+<?php require __DIR__ . '/../../config/database.php';?>
 
 
 <!DOCTYPE html>
@@ -10,16 +10,16 @@ ob_start();
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../public/assets/css/style.css">
-    <link rel="stylesheet" href="../public/assets/css/input.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/input.css">
     <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.css" />
     <script src="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.js"></script>
     <title>Restaurant</title>
 </head>
 <body>
-    <div class="bg-cover bg-center h-screen flex flex-col" style="background-image: url('../public/assets/images/food.jpg');"> 
-        <?php include '../app/header.php';?> <!--include header-->
+    <div class="bg-cover bg-center h-screen flex flex-col" style="background-image: url('../assets/images/food.jpg');"> 
+        <?php include __DIR__ . '/../../includes/header.php';?> <!--include header-->
         
         <div class="flex flex-col justify-center items-start h-full p-4">
 
@@ -44,22 +44,22 @@ ob_start();
     <h2 class="text-3xl font-bold text-center mb-6 text-amber-400">Our Services</h2>
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         <div class="bg-white rounded-lg shadow-md p-6 text-center transition-colors duration-300 hover:bg-amber-400 hover:text-white" data-aos="fade-up" data-aos-delay="100">
-            <img src="../public/assets/icons/user.png" alt="by Kiranshastry" class="w-20 h-20 mb-4 mx-auto">
+            <img src="../assets/icons/user.png" alt="by Kiranshastry" class="w-20 h-20 mb-4 mx-auto">
             <h3 class="text-5xl font-semibold mb-4">Master Chefs</h3>
             <p class="mb-0 text-2xl">Experience culinary artistry from our skilled chefs.</p>
         </div>
         <div class="bg-white rounded-lg shadow-md p-6 text-center transition-colors duration-300 hover:bg-amber-400 hover:text-white" data-aos="fade-up" data-aos-delay="200">
-            <img src="../public/assets/icons/cutlery.png" alt="by Pixel perfect" class="w-20 h-20 mb-4 mx-auto">
+            <img src="../assets/icons/cutlery.png" alt="by Pixel perfect" class="w-20 h-20 mb-4 mx-auto">
             <h3 class="text-5xl font-semibold mb-4">Quality Food</h3>
             <p class="mb-0 text-2xl">We use only the freshest ingredients in our dishes.</p>
         </div>
         <div class="bg-white rounded-lg shadow-md p-6 text-center transition-colors duration-300 hover:bg-amber-400 hover:text-white" data-aos="fade-up" data-aos-delay="300">
-            <img src="../public/assets/icons/grocery-store.png" alt="by Frey Wazza" class="w-20 h-20 mb-4 mx-auto">
+            <img src="../assets/icons/grocery-store.png" alt="by Frey Wazza" class="w-20 h-20 mb-4 mx-auto">
             <h3 class="text-5xl font-semibold mb-4">Online Order</h3>
             <p class="mb-0 text-2xl">Enjoy hassle-free online ordering for your convenience.</p>
         </div>
         <div class="bg-white rounded-lg shadow-md p-6 text-center transition-colors duration-300 hover:bg-amber-400 hover:text-white" data-aos="fade-up" data-aos-delay="400">
-            <img src="../public/assets/icons/24-hours.png" alt="by Uniconlabs" class="w-20 h-20 mb-4 mx-auto">
+            <img src="../assets/icons/24-hours.png" alt="by Uniconlabs" class="w-20 h-20 mb-4 mx-auto">
             <h3 class="text-5xl font-semibold mb-4">24/7 Service</h3>
             <p class="mb-0 text-2xl">Our service is available around the clock to serve you.</p>
         </div>
@@ -71,7 +71,7 @@ ob_start();
     <div id="about-us" class="container mx-auto px-4 py-8 mt-64" data-aos="fade-up" data-aos-delay="100"> <!-- Staggered delay -->
     <h2 class="text-3xl font-bold text-center mb-6 text-amber-400" data-aos="fade-up" data-aos-delay="200">About Us</h2> <!-- Delayed for the header -->
     <div class="flex flex-col md:flex-row items-center" data-aos="fade-up" data-aos-delay="300"> <!-- Delayed for the flex container -->
-        <img src="../public/assets/images/restaurant.jpg" alt="Restaurant Image" class="w-full md:w-1/2 h-auto mb-4 md:mr-4 rounded-lg">
+        <img src="../assets/images/restaurant.jpg" alt="Restaurant Image" class="w-full md:w-1/2 h-auto mb-4 md:mr-4 rounded-lg">
         <div class="top-1/2 w-2/3 pt-4">
             <h1 class="text-2xl md:text-4xl font-bold mb-4 text-amber-400" data-aos="fade-up" data-aos-delay="400">Welcome to Our Restaurant</h1> <!-- Delayed for the H1 -->
             <p class="text-sm md:text-base text-gray-700" data-aos="fade-up" data-aos-delay="400"> <!-- Delayed for the paragraph -->
@@ -102,7 +102,7 @@ ob_start();
                     <div>
                         <!-- Breakfast Items -->
                         <div class="space-y-4">
-                            <form action="../reservations/cart.php" method="POST">
+                            <form action="../actions/cart.php" method="POST">
                                 <div class="border p-4 rounded-lg bg-white">
                                     <h4 class="text-lg font-semibold">Pancakes</h4>
                                     <p class="font-bold text-yellow-700">$5</p>
@@ -112,7 +112,7 @@ ob_start();
                                     <button type="submit" class="mt-4 w-full py-2 bg-yellow-500 hover:bg-yellow-600 text-white font-bold rounded">ADD TO CART</button>
                                 </div>
                             </form>
-                            <form action="../reservations/cart.php" method="POST">
+                            <form action="../actions/cart.php" method="POST">
                                 <div class="border p-4 rounded-lg bg-white">
                                     <h4 class="text-lg font-semibold">Eggs & Toast</h4>
                                     <p class="font-bold text-yellow-700">$7</p>
@@ -135,7 +135,7 @@ ob_start();
                     <div>
                         <!-- Lunch Items -->
                         <div class="space-y-4">
-                            <form action="../reservations/cart.php" method="POST">
+                            <form action="../actions/cart.php" method="POST">
                                 <div class="border p-4 rounded-lg bg-white">
                                     <h4 class="text-lg font-semibold">Cheeseburger</h4>
                                     <p class="font-bold text-yellow-700">$8</p>
@@ -145,7 +145,7 @@ ob_start();
                                     <button type="submit" class="mt-4 w-full py-2 bg-yellow-500 hover:bg-yellow-600 text-white font-bold rounded">ADD TO CART</button>
                                 </div>
                             </form>
-                            <form action="../reservations/cart.php" method="POST">
+                            <form action="../actions/cart.php" method="POST">
                                 <div class="border p-4 rounded-lg bg-white">
                                     <h4 class="text-lg font-semibold">Caesar Salad</h4>
                                     <p class="font-bold text-yellow-700">$6</p>
@@ -168,7 +168,7 @@ ob_start();
                     <div>
                         <!-- Dinner Items -->
                         <div class="space-y-4">
-                            <form action="../reservations/cart.php" method="POST">
+                            <form action="../actions/cart.php" method="POST">
                                 <div class="border p-4 rounded-lg bg-white">
                                     <h4 class="text-lg font-semibold">Steak</h4>
                                     <p class="font-bold text-yellow-700">$12</p>
@@ -178,7 +178,7 @@ ob_start();
                                     <button type="submit" class="mt-4 w-full py-2 bg-yellow-500 hover:bg-yellow-600 text-white font-bold rounded">ADD TO CART</button>
                                 </div>
                             </form>
-                            <form action="../reservations/cart.php" method="POST">
+                            <form action="../actions/cart.php" method="POST">
                                 <div class="border p-4 rounded-lg bg-white">
                                     <h4 class="text-lg font-semibold">Grilled Salmon</h4>
                                     <p class="font-bold text-yellow-700">$15</p>
@@ -198,7 +198,7 @@ ob_start();
 
 
         <!--book A table panil-->
-    <div id="booking" class="bg-cover bg-center h-screen flex flex-col mt-64" style="background-image: url('../public/assets/images/food.jpg');"> 
+    <div id="booking" class="bg-cover bg-center h-screen flex flex-col mt-64" style="background-image: url('../assets/images/food.jpg');"> 
         <div class="flex flex-col justify-center items-start h-full p-4">
                 <div class="max-w-4xl mx-auto text-center py-12 px-6 bg-blue-900 text-white rounded-lg shadow-lg">
                     <!-- Booking Header -->
@@ -206,7 +206,7 @@ ob_start();
                     <h1 class="text-4xl font-bold uppercase mb-8">Book A Table Online</h1>
 
                     <!-- Booking Form -->
-                    <form action="../reservations/booking.php" method="POST" class="grid grid-cols-2 gap-4">
+                    <form action="../actions/booking.php" method="POST" class="grid grid-cols-2 gap-4">
 
                         <!-- Date & Time -->
                         <div class="col-span-2 md:col-span-1">
@@ -254,7 +254,7 @@ ob_start();
 
     <!-- Comment form -->
     <?php if (isset($_SESSION['id'])): ?>
-        <form action="../reservations/comments.php" method="POST" class="mb-4">
+        <form action="../actions/comments.php" method="POST" class="mb-4">
             <textarea name="comment" rows="3" class="border rounded p-2 w-full" placeholder="Write your comment..." required></textarea>
             <button type="submit" class="mt-2 bg-yellow-500 text-white rounded p-2">Submit</button>
         </form>
@@ -287,15 +287,15 @@ ob_start();
 
 
 <!--comments Auto-scroll-->
-<script src="../public/assets/js/commentsAutoScroll.js"></script>
+<script src="../assets/js/commentsAutoScroll.js"></script>
 <!--scroll to booking-->
-<script src="../public/assets/js/scrollToBooking.js"></script>
+<script src="../assets/js/scrollToBooking.js"></script>
 <!--scroll to contact-->
-<script src="../public/assets/js/scrollToContact.js"></script>
+<script src="../assets/js/scrollToContact.js"></script>
 <!--scroll-top button-->
-<script src="../public/assets/js/scrollTopButton.js"></script>
+<script src="../assets/js/scrollTopButton.js"></script>
 <!--scroll to about us-->
-<script src="../public/assets/js/scrollToAboutUs.js"></script>
+<script src="../assets/js/scrollToAboutUs.js"></script>
 </body>
 </html>
 

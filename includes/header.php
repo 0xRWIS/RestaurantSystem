@@ -45,19 +45,19 @@ if (isset($_SESSION['id'])) {
             </button>
             <nav id="navMenu" class="hidden md:flex md:space-x-4">
                 <ul class="flex space-x-4">
-                    <li><a href="../app/App.php" class="text-white hover:text-amber-400">Home</a></li>
+                    <li><a href="../pages/index.php" class="text-white hover:text-amber-400">Home</a></li>
                     <li><a href="#about-us" class="text-white hover:text-amber-400" onclick="scrollToAbout()">About</a></li>
                     <li><a href="#" class="text-white hover:text-amber-400" onclick="scrollToService()">Services</a></li>
-                    <li><a href="../app/booking.php" class="text-white hover:text-amber-400">Booking</a></li>
-                    <li><a href="../app/cart.php" class="text-white hover:text-amber-400">Cart</a></li>
+                    <li><a href="../pages/booking.php" class="text-white hover:text-amber-400">Booking</a></li>
+                    <li><a href="../pages/cart.php" class="text-white hover:text-amber-400">Cart</a></li>
                     <?php if (isset($_SESSION['id'])): ?>
                             <?php if ($_SESSION['role'] === 'admin'): ?>
-                                <li><a href="../app/dashboard.php" class="text-white hover:text-amber-400">Dashboard</a></li>
+                                <li><a href="../pages/dashboard.php" class="text-white hover:text-amber-400">Dashboard</a></li>
                             <?php endif; ?>
                         <li class="text-white">Welcome, <?php echo htmlspecialchars(strtoupper($_SESSION['first_name'])); ?></li>
-                        <li><a href="../logs/sign-out.php" class="text-white hover:text-amber-400">Logout</a></li>
+                        <li><a href="../auth/sign-out.php" class="text-white hover:text-amber-400">Logout</a></li>
                     <?php else: ?>
-                        <li><a href="../logs/sign-in.php" class="text-white hover:text-amber-400">Login</a></li>
+                        <li><a href="../auth/sign-in.php" class="text-white hover:text-amber-400">Login</a></li>
                     <?php endif; ?>
                 </ul>
             </nav>
@@ -74,16 +74,16 @@ if (isset($_SESSION['id'])) {
             </button>
         </div>
         <ul class="flex flex-col items-center justify-center h-full text-white">
-            <li class="mb-4"><a href="../app/App.php" class="hover:text-amber-400" onclick="closeMobileMenu()">Home</a></li>
+            <li class="mb-4"><a href="../pages/index.php" class="hover:text-amber-400" onclick="closeMobileMenu()">Home</a></li>
             <li class="mb-4"><a href="#about-us" class="hover:text-amber-400" onclick="scrollToAbout(); closeMobileMenu()">About</a></li>
             <li class="mb-4"><a href="#" class="hover:text-amber-400" onclick="scrollToService(); closeMobileMenu()">Services</a></li>
-            <li class="mb-4"><a href="../app/booking.php" class="hover:text-amber-400" onclick="closeMobileMenu()">Booking</a></li>
-            <li class="mb-4"><a href="../app/cart.php" class="hover:text-amber-400" onclick="closeMobileMenu()">Cart</a></li>
+            <li class="mb-4"><a href="../pages/booking.php" class="hover:text-amber-400" onclick="closeMobileMenu()">Booking</a></li>
+            <li class="mb-4"><a href="../pages/cart.php" class="hover:text-amber-400" onclick="closeMobileMenu()">Cart</a></li>
             <?php if (isset($_SESSION['id'])): ?>
                 <li class="mb-4">Welcome, <?php echo htmlspecialchars(strtoupper($_SESSION['first_name'])); ?></li>
-                <li><a href="../logs/sign-out.php" class="hover:text-amber-400" onclick="closeMobileMenu()">Logout</a></li>
+                <li><a href="../auth/sign-out.php" class="hover:text-amber-400" onclick="closeMobileMenu()">Logout</a></li>
             <?php else: ?>
-                <li><a href="../logs/sign-in.php" class="hover:text-amber-400" onclick="closeMobileMenu()">Login</a></li>
+                <li><a href="../auth/sign-in.php" class="hover:text-amber-400" onclick="closeMobileMenu()">Login</a></li>
             <?php endif; ?>
         </ul>
     </nav>

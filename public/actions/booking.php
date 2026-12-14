@@ -1,6 +1,6 @@
 <!--Check if the user is logged in to submit a booking-->
 <?php
-require '../config/database.php';
+require __DIR__ . '/../../config/database.php';
 session_start();
 
 if (isset($_SESSION['id'])) {
@@ -18,7 +18,7 @@ if (isset($_SESSION['id'])) {
             $stmt->execute([$user_id, $booking_datetime, $number_of_people, $special_requests]);
 
             $_SESSION['alert'] = 'Booked a table';
-            header('location: ../app/booking.php');
+            header('location: ../pages/booking.php');
             exit();
         } 
     }

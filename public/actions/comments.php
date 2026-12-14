@@ -1,5 +1,5 @@
 <?php
-require '../config/database.php';
+require __DIR__ . '/../../config/database.php';
 session_start();
 
 // Handle form submission
@@ -11,7 +11,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_SESSION['id'])) {
     $sql = "INSERT INTO comments (user_id, comment, created_at) VALUES (?, ?, NOW())";
       $stmt = $dbconnect->prepare($sql);
       $stmt->execute([$userId, $comment]);
-      header('location: ../app/index.php');
+      header('location: ../pages/index.php');
       exit();
   }
 }

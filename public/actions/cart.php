@@ -1,5 +1,5 @@
 <?php
-require '../config/database.php';
+require __DIR__ . '/../../config/database.php';
 session_start();
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -24,7 +24,7 @@ if (isset($_POST['item_name']) && isset($_POST['price']) && isset($_POST['quanti
         echo "Error: " . $e->getMessage();
     }
         $_SESSION['cart'] = 'add to your cart';
-        // header('location: ../app/index.php'); 
+        // header('location: ../pages/index.php'); 
         // exit();
     } else {
         echo "Invalid request.";
@@ -35,6 +35,6 @@ if (isset($_SESSION['cart'])) {
     unset($_SESSION['cart']); // Clear the message after displaying it
 }
 
-header("location: ../app/cart.php");
+header("location: ../pages/cart.php");
 exit();
 ?>
