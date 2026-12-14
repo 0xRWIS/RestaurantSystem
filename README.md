@@ -13,11 +13,9 @@ First, clone the repository to your local machine:
 git clone https://github.com/0xDLT/restaurantsystem.git
 cd restaurantsystem
 ```
-### Step 2: Create `Config` Folder && Add `database.php` File
+### Step 2: Import `database/schema.sql`
 
-- Import The Schema Into Your Project. `schema.sql`
-
-### Step 3: Create `Config` Folder && Add `database.php` File
+### Step 3: Add `config/database.php`
 
 ```php
 <?php
