@@ -18,7 +18,7 @@ if (isset($_SESSION['id'])) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
     <style>
         /* Full screen mobile menu styles */
         #mobileMenu {
@@ -36,7 +36,7 @@ if (isset($_SESSION['id'])) {
     <header class="p-4">
         <div class="container mx-auto flex justify-between items-center">
             <h1 class="text-amber-400 text-2xl font-bold">Restaurant</h1>
-            <button id="hamburger" class="block md:hidden text-white focus:outline-none">
+            <button id="hamburger" class="block md:hidden text-white focus:outline-hidden">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
                 </svg>
@@ -65,7 +65,7 @@ if (isset($_SESSION['id'])) {
     <!-- Mobile menu, hidden by default -->
     <nav id="mobileMenu" class="hidden md:hidden">
         <div class="flex justify-end p-4">
-            <button id="closeMenu" class="text-white focus:outline-none">
+            <button id="closeMenu" class="text-white focus:outline-hidden">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
                 </svg>

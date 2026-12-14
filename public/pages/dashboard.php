@@ -54,7 +54,7 @@ if (isset($_SESSION['role']) && $_SESSION['role'] === 'admin') {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
     <title>DashBoard</title>
 </head>
 <body class="bg-gray-100 h-screen">
@@ -68,7 +68,7 @@ if (isset($_SESSION['role']) && $_SESSION['role'] === 'admin') {
     <!-- Main Content and Menu Section -->
     <div class="flex h-screen mt-4">
         <!-- Main Content Section -->
-        <div class="bg-gray-100 flex-grow flex flex-col items-center p-4">
+        <div class="bg-gray-100 grow flex flex-col items-center p-4">
             <!-- Analytics and Cards Section -->
             <div class="bg-white rounded-lg shadow-lg p-6 w-full max-w-xl mb-8">
                 <h1 class="text-2xl font-semibold mb-4">Analytics Overview</h1>

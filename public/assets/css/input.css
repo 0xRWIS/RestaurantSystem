@@ -1,17 +1,30 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss" source("../..");
+@source "../../../includes";
 
- /* Hide the scrollbar */
- .no-scrollbar::-webkit-scrollbar {
-    display: none;
-  }
-  .no-scrollbar {
-    -ms-overflow-style: none; /* IE and Edge */
-    scrollbar-width: none; /* Firefox */
+/* Preserve the previous border and button defaults after upgrading to Tailwind 4. */
+@layer base {
+  *,
+  ::before,
+  ::after,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200);
   }
 
-  /* Enable smooth scrolling */
-  .smooth-scroll {
-    scroll-behavior: smooth;
+  button:not(:disabled) {
+    cursor: pointer;
   }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.smooth-scroll {
+  scroll-behavior: smooth;
+}

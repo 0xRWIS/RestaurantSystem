@@ -71,8 +71,6 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../assets/css/style.css">
-    <link rel="stylesheet" href="../assets/css/input.css">
-    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
     <title>SignIn</title>
 </head>
 <body class="bg-gray-100" >   
@@ -84,22 +82,22 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 <div class="mb-4">
                     <label for="firstName" class="block text-sm font-medium text-gray-700">First Name:</label>
                     <input type="text" id="firstName" name="firstName" required
-                        class="mt-1 block w-full p-2 border border-gray-300 rounded-md focus:ring focus:ring-blue-300" />
+                        class="mt-1 block w-full p-2 border border-gray-300 rounded-md focus:ring-3 focus:ring-blue-300" />
                 </div>
                 <div class="mb-4">
                     <label for="lastName" class="block text-sm font-medium text-gray-700">Last Name:</label>
                     <input type="text" id="lastName" name="lastName" required
-                        class="mt-1 block w-full p-2 border border-gray-300 rounded-md focus:ring focus:ring-blue-300" />
+                        class="mt-1 block w-full p-2 border border-gray-300 rounded-md focus:ring-3 focus:ring-blue-300" />
                 </div>
                 <div class="mb-4">
                     <label for="email" class="block text-sm font-medium text-gray-700">Email:</label>
                     <input type="email" id="email" name="email" required
-                        class="mt-1 block w-full p-2 border border-gray-300 rounded-md focus:ring focus:ring-blue-300" />
+                        class="mt-1 block w-full p-2 border border-gray-300 rounded-md focus:ring-3 focus:ring-blue-300" />
                 </div>
                 <div class="mb-6">
                     <label for="password" class="block text-sm font-medium text-gray-700">Password:</label>
                     <input type="password" id="password" name="password" required
-                        class="mt-1 block w-full p-2 border border-gray-300 rounded-md focus:ring focus:ring-blue-300" />
+                        class="mt-1 block w-full p-2 border border-gray-300 rounded-md focus:ring-3 focus:ring-blue-300" />
                 </div>
                 <button type="submit"
                         class="w-full bg-blue-500 text-white font-semibold py-2 rounded-md hover:bg-blue-600 transition">

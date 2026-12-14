@@ -1,5 +1,9 @@
 {
+  "scripts": {
+    "build": "tailwindcss -i ./public/assets/css/input.css -o ./public/assets/css/style.css --minify"
+  },
   "devDependencies": {
-    "tailwindcss": "^3.4.12"
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
   }
 }
