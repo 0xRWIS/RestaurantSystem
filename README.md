@@ -37,8 +37,11 @@ try {
 }
 ```
 
-### Step 4: Install Required Packages
+### Step 4: Install dependencies and build the stylesheet
 
 ```bash
-npm install
+npm ci
+npm run build
 ```
+
+Run `npm run build` again after changing Tailwind classes in `public/` or `includes/`, or editing `public/assets/css/input.css`.
