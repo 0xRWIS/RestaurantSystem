@@ -46,8 +46,8 @@ if (isset($_SESSION['id'])) {
             <nav id="navMenu" class="hidden md:flex md:space-x-4">
                 <ul class="flex space-x-4">
                     <li><a href="../pages/index.php" class="text-white hover:text-amber-400">Home</a></li>
-                    <li><a href="#about-us" class="text-white hover:text-amber-400" onclick="scrollToAbout()">About</a></li>
-                    <li><a href="#" class="text-white hover:text-amber-400" onclick="scrollToService()">Services</a></li>
+                    <li><a href="../pages/index.php#about-us" class="text-white hover:text-amber-400" onclick="scrollToAbout()">About</a></li>
+                    <li><a href="../pages/index.php#contact" class="text-white hover:text-amber-400" onclick="scrollToService()">Services</a></li>
                     <li><a href="../pages/booking.php" class="text-white hover:text-amber-400">Booking</a></li>
                     <li><a href="../pages/cart.php" class="text-white hover:text-amber-400">Cart</a></li>
                     <?php if (isset($_SESSION['id'])): ?>
@@ -75,8 +75,8 @@ if (isset($_SESSION['id'])) {
         </div>
         <ul class="flex flex-col items-center justify-center h-full text-white">
             <li class="mb-4"><a href="../pages/index.php" class="hover:text-amber-400" onclick="closeMobileMenu()">Home</a></li>
-            <li class="mb-4"><a href="#about-us" class="hover:text-amber-400" onclick="scrollToAbout(); closeMobileMenu()">About</a></li>
-            <li class="mb-4"><a href="#" class="hover:text-amber-400" onclick="scrollToService(); closeMobileMenu()">Services</a></li>
+            <li class="mb-4"><a href="../pages/index.php#about-us" class="hover:text-amber-400" onclick="scrollToAbout(); closeMobileMenu()">About</a></li>
+            <li class="mb-4"><a href="../pages/index.php#contact" class="hover:text-amber-400" onclick="scrollToService(); closeMobileMenu()">Services</a></li>
             <li class="mb-4"><a href="../pages/booking.php" class="hover:text-amber-400" onclick="closeMobileMenu()">Booking</a></li>
             <li class="mb-4"><a href="../pages/cart.php" class="hover:text-amber-400" onclick="closeMobileMenu()">Cart</a></li>
             <?php if (isset($_SESSION['id'])): ?>

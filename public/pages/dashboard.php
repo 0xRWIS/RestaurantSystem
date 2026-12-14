@@ -149,7 +149,7 @@ if (isset($_SESSION['role']) && $_SESSION['role'] === 'admin') {
         <div class="bg-white w-64 h-48 shadow-lg p-4 rounded-lg">
             <h2 class="text-xl font-semibold mb-1 p-2">Menu</h2>
             <ul class="space-y-0.5 px-2 pb-1">
-                <li><a href="#" class="text-blue-600 hover:underline">Home</a></li>
+                <li><a href="index.php" class="text-blue-600 hover:underline">Home</a></li>
                 <li><a href="#" class="text-blue-600 hover:underline">Users</a></li>
                 <li><a href="#" class="text-blue-600 hover:underline">Schedule</a></li>
                 <li><a href="#" class="text-blue-600 hover:underline">Items</a></li>
